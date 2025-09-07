@@ -1,0 +1,8 @@
+{
+    "display_name": "Nikki Memory",
+    "loading_order": 1000,
+    "js": "index.js",
+    "author": "Nikki Project",
+    "version": "1.0.0",
+    "description": "Memory integration for Nikki"
+}
