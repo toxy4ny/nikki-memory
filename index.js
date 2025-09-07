@@ -18,7 +18,6 @@
         return null;
     }
     
-    // Автоматическая проверка при загрузке
     $(document).ready(async function() {
         console.log('🧠 Nikki Memory Extension Loading...');
         const stats = await checkMemoryStats();
